@@ -17,13 +17,14 @@
 
   /*SUMMER COLORS: #fed9b7, #fdfcdc, #f07167*/
   /*Halloween COLORS: #e36414, #fb8b24, #9a031e*/
-  --color-barBG: #450000;
-  --color-barBGbg: #b62e00;
-  --color-barSP: #f9d500;
+  /*Turkey COLORS: #450000, #b62e00, #f9d500*/
+  --color-barBG: #cdb4db;
+  --color-barBGbg: #ffc8dd;
+  --color-barSP: #000000;
 }
 
 body {
-  background-image: url(/fourwordmatchbgthanks.svg);
+  background-image: url(/hollybg.svg);
   background-repeat: no-repeat;
   background-position: center;
   background-attachment: fixed;
